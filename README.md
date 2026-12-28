@@ -1,5 +1,4 @@
-# commercial-lease-analysis
-
+# # Commercial Building Leased to Adidas: Lease & Investment Analysis (MySQL)
 **Author:** Tapeesh Kumar · **Tools:** MySQL 8 (CTEs, recursive CTEs, window functions) · **Currency:** INR
 
 ## The project
