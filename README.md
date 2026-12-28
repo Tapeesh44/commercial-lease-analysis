@@ -1,4 +1,4 @@
-# Commercial Building & Retail Lease: Investment Analysis (SQL)
+# commercial-lease-analysis
 
 **Author:** Tapeesh Kumar · **Tools:** MySQL 8 (CTEs, recursive CTEs, window functions) · **Currency:** INR
 
