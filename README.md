@@ -1,4 +1,19 @@
 # # Commercial Building Leased to Adidas: Lease & Investment Analysis (MySQL)
+## Power BI Dashboard
+
+![Dashboard](dashboard.png)
+
+Built in Power BI Desktop from the MySQL output (monthly schedule, cost lines, contractor bids).
+DAX measures: net cash flow, cumulative net cash, payback month and year-1 DSCR.
+
+| Metric | Result |
+|---|---|
+| Total project cost | ₹1.30 crore |
+| Debt service coverage, year 1 | 3.14x (rising to 4.86x) |
+| Owner's own money paid back | Month 34 |
+| Contractor saving vs. most expensive bid | ₹19 lakh |
+
+The `.pbix` file is in this repo. Open it in Power BI Desktop (free) to explore the visuals.
 **Author:** Tapeesh Kumar · **Tools:** MySQL 8 (CTEs, recursive CTEs, window functions) · **Currency:** INR
 
 ## The project
