@@ -1,7 +1,7 @@
 # # Commercial Building Leased to Adidas: Lease & Investment Analysis (MySQL)
 ## Power BI Dashboard
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 Built in Power BI Desktop from the MySQL output (monthly schedule, cost lines, contractor bids).
 DAX measures: net cash flow, cumulative net cash, payback month and year-1 DSCR.
